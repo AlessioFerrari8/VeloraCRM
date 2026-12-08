@@ -1,6 +1,6 @@
 # VeloraCRM — Proposta
 
-**Coppia:** Alessio Ferrari, [COMPAGNO] · **Classe:** 5CI · **Materia:** TPSIT · **Data:** 06/12/2026
+**Coppia:** Alessio Ferrari, Manuel Gjergji · **Classe:** 5CI · **Materia:** TPSIT · **Data:** 06/12/2026
 
 ## Il problema
 
@@ -34,10 +34,10 @@ Fatturazione, invio reale di email, sincronizzazione con calendari esterni, più
 |---|---|---|
 | Aziende | 1 → N Contatti, 1 → N Trattative | Alessio Ferrari |
 | Contatti | N → 1 Azienda, 1 → N Attività | Alessio Ferrari |
-| Trattative | N → 1 Azienda, 1 → N Attività | [COMPAGNO] |
-| Attività | N → 1 Contatto o Trattativa, N → 1 Utente assegnato | [COMPAGNO] |
+| Trattative | N → 1 Azienda, 1 → N Attività | Manuel Gjergji |
+| Attività | N → 1 Contatto o Trattativa, N → 1 Utente assegnato | Manuel Gjergji |
 | Prodotti | 1 → N righe di Preventivo | Alessio Ferrari |
-| Preventivi | N → 1 Trattativa, 1 → N righe (Prodotto, quantità, prezzo) | [COMPAGNO] |
+| Preventivi | N → 1 Trattativa, 1 → N righe (Prodotto, quantità, prezzo) | Manuel Gjergji |
 
 Gli **utenti** servono all'autenticazione e ai ruoli; ogni azienda, trattativa e attività ha un utente responsabile.
 
